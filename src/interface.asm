@@ -205,3 +205,7 @@ print "    room: ROOM_PATCH_ADDR.PreBotwoon,"
 print "    patch: PATCHES.Room_PreBotwoon_Patch_01"
 print "  },"
 print "];"
+print ""
+print "export const CUSTOM_PLMS = {"
+%PrintLabelAddress(SaveStationMini)
+print "};"
